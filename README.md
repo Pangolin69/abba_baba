@@ -13,10 +13,10 @@
 </p>
 
 <p align="center">
-  <img alt="Python" src="https://img.shields.io/badge/python-%E2%89%A53.8-40318D">
-  <img alt="Dependencies" src="https://img.shields.io/badge/dependencies-NumPy%20(%2B%20matplotlib)-7869C4">
-  <img alt="License" src="https://img.shields.io/badge/license-MIT-9AD284">
-  <img alt="Version" src="https://img.shields.io/badge/version-1.1.0-C46C71">
+  <img alt="Python 3.8 or later" src="docs/img/badge_python.svg">
+  <img alt="Dependencies NumPy and matplotlib" src="docs/img/badge_dependencies.svg">
+  <img alt="License MIT" src="docs/img/badge_license.svg">
+  <img alt="Version 1.1.0" src="docs/img/badge_version.svg">
 </p>
 
 ---
@@ -214,7 +214,7 @@ Neighboring SNPs are linked and therefore not independent, which makes the usual
 \qquad
 Z = \frac{|D|}{\widehat{\mathrm{SE}}},
 \qquad
-p = \operatorname{erfc}\!\left(\frac{Z}{\sqrt{2}}\right),
+p = \mathrm{erfc}\left(\frac{Z}{\sqrt{2}}\right),
 ```
 
 where $`D_{(-j)}`$ is *D* without block *j* and $`\bar{D}_{(\cdot)}`$ their mean. The p value is two-tailed and rests on the normal approximation of *Z*. A Z score above 3 is the conventional threshold for a significant departure, which corresponds to *p* ≈ 0.0027.
@@ -250,7 +250,7 @@ At each AIM *l*, the allele that is more common in parent 2 is the parent 2 alle
 ```math
 h_s \;=\; \frac{1}{L_s}\sum_{l=1}^{L_s} d_{sl}
 \qquad\text{and}\qquad
-H_s \;=\; \frac{1}{L_s}\sum_{l=1}^{L_s} \mathbf{1}\!\left[\,0 < x_{sl} < 1\,\right].
+H_s \;=\; \frac{1}{L_s}\sum_{l=1}^{L_s} \mathbf{1}\left[\,0 < x_{sl} < 1\,\right].
 ```
 
 The **hybrid index** *h* is the proportion of the sample's alleles at the markers that come from parent 2. It is 0 for a pure parent 1 individual and 1 for a pure parent 2 individual, and it estimates the share of the genome inherited from each parent. The **interspecific heterozygosity** *H* is the share of markers at which the sample carries one allele from each parent. It reflects how recently the two parental genomes came together, because every generation of recombination and segregation after the F1 converts heterozygous markers into homozygous ones.
@@ -471,7 +471,7 @@ python -m pip install pytest
 python -m pytest -q
 ```
 
-The figures of this manual are rebuilt from the test data by `python docs/make_figures.py`, the logo by `python docs/make_logo.py`, and the test data themselves by `python test_data/simulate_test_data.py` (which needs `pip install msprime`).
+The figures of this manual are rebuilt from the test data by `python docs/make_figures.py`, the logo by `python docs/make_logo.py`, the badges by `python docs/make_badges.py`, and the test data themselves by `python test_data/simulate_test_data.py` (which needs `pip install msprime`).
 
 ## How to cite
 

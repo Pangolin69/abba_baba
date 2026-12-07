@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "abba_baba.py: ABBA-BABA tests and hybrid index from VCF files"
+version: 1.1.0
+date-released: 2026-12-08
+license: MIT
+repository-code: "https://github.com/Pangolin69/abba_baba"
+authors:
+  - family-names: Poczai
+    given-names: Peter
+    orcid: "https://orcid.org/0009-0008-1228-4668"
+    affiliation: "Finnish Museum of Natural History (LUOMUS), University of Helsinki"
+keywords:
+  - ABBA-BABA
+  - Patterson's D
+  - f4-ratio
+  - introgression
+  - hybrid index
+  - triangle plot
+  - VCF

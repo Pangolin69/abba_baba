@@ -1,0 +1,6 @@
+# P1	P2	P3
+popA	popB	popC
+popA	popB	popD
+popA	F1	popC
+popA	BC1_A	popC
+popA	F2	popC
